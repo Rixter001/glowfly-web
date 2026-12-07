@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GLOWFLY — Confidentialité / Privacy</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 32px 20px 64px;
+        background: #05060f;
+        color: #fff1d2;
+        line-height: 1.55;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 28px;
+        letter-spacing: 0.08em;
+      }
+      h2 {
+        margin-top: 28px;
+        font-size: 19px;
+        color: #ffe49a;
+      }
+      p,
+      li {
+        color: #cfc7e0;
+      }
+      a {
+        color: #ffe49a;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid #2a2a44;
+        margin: 32px 0;
+      }
+      .muted {
+        color: #8f88a8;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>GLOWFLY — Confidentialité / Privacy</h1>
+      <p class="muted">Dernière mise à jour : décembre 2026</p>
+
+      <h2>Version web</h2>
+      <p>
+        Sans serveur configuré, la version web de GLOWFLY ne collecte aucune donnée personnelle et
+        n'envoie rien à un serveur. La sauvegarde, les statistiques et le journal d'erreurs local
+        restent dans le stockage de votre navigateur. Vous pouvez les effacer à tout moment depuis
+        « Réglages → Tout effacer ».
+      </p>
+
+      <h2>Version Android</h2>
+      <p>
+        Aucun compte n'est nécessaire pour jouer. L'appli peut communiquer avec le serveur du jeu
+        (hébergé chez Supabase, qui agit comme sous-traitant technique) pour trois choses : classer
+        vos scores, vérifier vos achats auprès de Google Play et, si cette option est activée,
+        vérifier que l'appli est authentique (Google Play Integrity).
+      </p>
+      <ul>
+        <li>
+          <strong>Identifiant d'installation :</strong> un identifiant aléatoire créé par l'appli,
+          sans lien avec votre compte Google, votre nom ou votre adresse e-mail. Il est envoyé au
+          serveur avec vos scores et vos achats. Le classement n'affiche qu'une étiquette de 4
+          caractères qui en est dérivée. Il disparaît si vous effacez les données de l'appli ou la
+          désinstallez.
+        </li>
+        <li>
+          <strong>Scores :</strong> pour vérifier un score, l'appli envoie la graine du parcours et
+          la liste des actions de la partie ; le serveur la rejoue pour recalculer le score, puis
+          ne conserve que le meilleur score.
+        </li>
+        <li>
+          <strong>Achats :</strong> le serveur conserve le jeton d'achat Google, le produit et le
+          numéro de commande, pour ne pas créditer deux fois le même achat et le restaurer après une
+          réinstallation. Le paiement est traité par Google ; le jeu ne voit aucune donnée bancaire.
+        </li>
+        <li>
+          <strong>Lutte contre la triche :</strong> le serveur mesure le rythme des tapes de chaque
+          partie. Une partie qui paraît jouée par un robot peut être conservée avec ces mesures
+          (nombre de tapes, régularité) pour vérification, et n'apparaît alors pas au classement.
+        </li>
+        <li>
+          <strong>Adresse IP :</strong> elle n'est pas enregistrée telle quelle. Le serveur n'en garde
+          qu'une empreinte non réversible, pour limiter les abus, pendant au plus un jour.
+        </li>
+        <li>
+          <strong>Publicités :</strong> fournies par Google AdMob, qui peut utiliser l'identifiant
+          publicitaire et des données techniques. Le consentement RGPD est demandé avant toute
+          publicité personnalisée. Pour confirmer qu'une publicité récompensée a bien été
+          regardée, l'identifiant d'installation est transmis à AdMob, qui le renvoie à notre
+          serveur.
+        </li>
+        <li>
+          <strong>Progression :</strong> le serveur conserve, pour chaque identifiant
+          d'installation, votre solde (gouttes, vies, achats), vos apparences, défis, trophées et
+          statistiques de jeu, afin qu'ils ne puissent pas être modifiés en dehors du jeu.
+        </li>
+        <li>
+          <strong>Sauvegarde en ligne :</strong> facultative, via Google Play Jeux. Elle contient aussi l'identifiant d'installation, pour retrouver votre progression après une réinstallation.
+        </li>
+        <li>Aucune donnée n'est vendue.</li>
+      </ul>
+      <p>
+        Pour demander la suppression des données associées à votre identifiant d'installation,
+        écrivez au contact ci-dessous en joignant l'identifiant (Réglages, tout en bas : « ID … »).
+      </p>
+
+      <h2>Contact</h2>
+      <p class="muted">
+        Éditeur : Rixter — contact :
+        <a href="mailto:ricardoestephan01@gmail.com">ricardoestephan01@gmail.com</a>
+      </p>
+
+      <hr />
+
+      <h2>English</h2>
+      <p>
+        No account is needed to play. Without a configured server, the web version of GLOWFLY
+        collects no personal data and sends nothing to a server; saves, statistics and the local
+        error log stay in your browser storage (erase them from “Settings → Erase everything”).
+      </p>
+      <p>
+        The Android app can talk to the game server (hosted by Supabase, acting as a technical
+        processor) to rank your scores, verify your purchases with Google Play and, if enabled,
+        check that the app is genuine (Google Play Integrity). It sends a random installation ID
+        (not linked to your Google account, name or e-mail), and for scores the run seed and the
+        list of in-game actions, which the server replays to recompute the score. Purchase tokens,
+        product and order numbers are kept to avoid double crediting and to restore purchases. The
+        server also keeps, per installation ID, your balance (drops, lives, purchases), looks,
+        missions, achievements and game statistics, so they cannot be changed outside the game. Your
+        IP address is not stored as is: only a non-reversible fingerprint is kept for at most a day,
+        to limit abuse. The server also measures tap rhythm in each run; a run that looks played by a
+        bot may be kept with those measures (tap count, regularity) for review and is then left
+        out of the leaderboard. Ads are served by Google AdMob, which may use the advertising identifier;
+        GDPR consent is requested before personalised ads; to confirm that a rewarded ad was actually
+        watched, the installation ID is passed to AdMob, which sends it back to our server. Nothing
+        is sold.
+      </p>
+      <p>
+        To request deletion of the data tied to your installation ID, write to the contact above
+        with the ID (Settings, at the bottom: “ID …”).
+      </p>
+
+      <p><a href="./">← Retour au jeu / Back to the game</a></p>
+    </main>
+  </body>
+</html>

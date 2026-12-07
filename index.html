@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: blob:; font-src &#39;self&#39; data:; media-src &#39;self&#39; data: blob:; connect-src &#39;self&#39;; worker-src &#39;self&#39;; manifest-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#05060f" />
+    <meta name="description" content="GLOWFLY — guide une luciole dans la forêt de nuit. Une touche, une lumière." />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="GLOWFLY" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305060f'/%3E%3Ccircle cx='16' cy='17' r='10' fill='%23d8ff6a' opacity='.3'/%3E%3Ccircle cx='16' cy='17' r='5' fill='%23f4ffb0'/%3E%3C/svg%3E"
+    />
+    <title>GLOWFLY</title>
+    <script type="module" crossorigin src="./assets/index-DBcOr8bN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-pT6Z1dee.css">
+  </head>
+  <body>
+    <div id="boot" aria-hidden="true"><span class="boot-glow"></span><span class="boot-name">GLOWFLY</span></div>
+    <canvas id="game"></canvas>
+    <div id="ui"></div>
+    <button id="pause" type="button" aria-label="Pause" hidden>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <rect x="6" y="5" width="4" height="14" rx="1" />
+        <rect x="14" y="5" width="4" height="14" rx="1" />
+      </svg>
+    </button>
+    <div id="safe-probe"></div>
+  </body>
+</html>

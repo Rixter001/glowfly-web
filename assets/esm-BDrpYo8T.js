@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DaifDiOJ.js","./index-DBcOr8bN.js","./index-pT6Z1dee.css"])))=>i.map(i=>d[i]);
+import{n as e,o as t}from"./index-DBcOr8bN.js";var n=t(`CapacitorPlayIntegrity`,{web:()=>e(()=>import(`./web-DaifDiOJ.js`).then(e=>new e.CapacitorPlayIntegrityWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as PlayIntegrity};
