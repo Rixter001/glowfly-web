@@ -1,0 +1,1 @@
+import{a as e}from"./index-DuAuqZpz.js";var t=class extends e{async requestIntegrityToken(e){if(!e.nonce)throw Error(`Nonce must be specified`);return{token:``}}};export{t as CapacitorPlayIntegrityWeb};
